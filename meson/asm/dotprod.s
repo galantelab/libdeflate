@@ -1,0 +1,2 @@
+.arch armv8.2-a+dotprod
+udot v0.4s, v0.16b, v0.16b
